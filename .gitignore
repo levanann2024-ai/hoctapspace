@@ -1,0 +1,21 @@
+# Go
+backend/bin/
+backend/server
+backend/tmp/
+*.test
+
+# Env
+.env
+backend/.env
+backend/.env.production
+frontend/.env
+frontend/.env.local
+
+# Node
+node_modules/
+frontend/dist/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
